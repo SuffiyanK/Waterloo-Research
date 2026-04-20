@@ -58,7 +58,7 @@ Not yet running regressions.
 
 **ELFI** must be constructed manually from the paper's legal analysis — no public source.
 
-## Reference Materials (in `.claude/`)
+## Reference Materials (project root)
 
 - `Statistical Model.docx` — **authoritative project brief**: 5 models, dataset structure, variable table, research questions, hypotheses
 - `Book1.xlsx` — Ontario wind-energy forecasting example (side reference, *not* the core dataset)
